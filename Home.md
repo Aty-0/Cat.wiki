@@ -21,6 +21,8 @@ Example:
 cat.info("hello world")
 `
 
+***
+
 ## Core
 `game_window` Class 
 
@@ -36,15 +38,19 @@ cat.info("hello world")
 
 `input` Class
 
+***
+
 ### Core | Utils
 `uuid_object` - Class
 
 `callback_storage` - Class
 
+***
+
 ## Game
 `game_object` - Class
 
-## Game | Components
+### Game | Components
 `component` - Class
 
 `camera` - Class 
@@ -57,13 +63,19 @@ cat.info("hello world")
 
 `transform` - Class
 
+***
+
 ## Scene
 `scene_manager` - Class
+
+***
 
 ## Graphics 
 `texture` - Class 
 
 `shader` - Class
+
+***
 
 ## 3rd party api
 
