@@ -1,4 +1,4 @@
-## Scripting in Cat Engine:
+## API Docs:
 
 ### Global functions:
 
@@ -36,7 +36,7 @@ cat.info("hello world")
 
 `input` Class
 
-## Core | Utils
+### Core | Utils
 `uuid_object` - Class
 
 `callback_storage` - Class
