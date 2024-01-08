@@ -57,7 +57,7 @@ cat.info("hello world")
 
 `test_comp_rotator` - Class **(Will be removed)**
 
-`physic_body` - Class
+`physical_body` - Class
 
 `drawable` - Class
 
