@@ -10,10 +10,7 @@
 
 `verb(text)` - Print a verbose message 
 
-
-### Fatal type of message is throw exception 
-
-`fatal(text)` - Print a fatal message (Warning, when you are call the `fatal` function will execute a crash) 
+`fatal(text)` - Print a fatal message ### (Warning, when you are call the `fatal` function will execute a crash) 
 
 ***
 
